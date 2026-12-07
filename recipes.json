@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-06",
+ "updated": "2026-11-29",
  "recipes": [
   {
    "attribution": "Tante Irma",
@@ -240,6 +240,104 @@
    "added": "2026-10-06",
    "source": "card",
    "sourceNote": "Transcribed from a handwritten recipe card, October 2026. Wording preserved as written."
+  },
+  {
+   "id": "brined-smoked-turkey-breasts-big-green-egg",
+   "title": "Brined, Smoked Turkey Breasts — Big Green Egg",
+   "attribution": "Jim Karle",
+   "category": "Mains",
+   "description": "Four bone-in turkey breasts, wet-brined overnight and smoked indirect on the Big Green Egg. Cooked Thanksgiving Day, Nov 26, 2026.",
+   "prepTime": "About 12 3/4 hours (brine, overnight)",
+   "cookTime": "About 3 hours, plus 45 minutes resting",
+   "servings": "",
+   "photo": "images/placeholder.svg",
+   "ingredients": [
+    "4 bone-in turkey breasts (from two turkeys)",
+    "For the brine:",
+    "3 cups apple juice or apple cider",
+    "2 gal. cold water",
+    "4 Tbsp. fresh rosemary leaves",
+    "5 cloves garlic, minced",
+    "1 1/2 cups kosher salt",
+    "2 cups brown sugar",
+    "3 Tbsp. peppercorns",
+    "5 whole bay leaves",
+    "Peel of 3 large oranges",
+    "Seasoning after brining (no salt — the brine seasons the meat through):",
+    "Pepper",
+    "Garlic powder",
+    "Paprika",
+    "Rosemary, thyme, and sage",
+    "Oil or melted butter, for the skin",
+    "Butter pats and rosemary, under the skin"
+   ],
+   "steps": [
+    "Brine: Dissolve the salt and sugar in the liquid; cool completely before the breasts go in (never into warm brine). Submerge the breasts at 6:00 PM the night before — about 12 3/4 hours is right for breasts this size; 24 hours is the hard ceiling.",
+    "Prep: Take the breasts out of the brine in the morning; rinse well and pat completely dry. Air-dry uncovered in the fridge until cook time.",
+    "Season: Oil or melted butter on the skin; butter pats and rosemary under the skin. Season with NO salt — the brine seasons the meat through: pepper, garlic powder, paprika, rosemary/thyme/sage. Take the breasts out of the fridge about 40 minutes before cooking.",
+    "Cook: Big Green Egg, indirect, apple or cherry wood, start at 275°F. Skin up, one probe per breast in the thickest part.",
+    "Cook: Start at 275°F; if the finish needs stretching, 260°F works mid-cook but tapers hard — plan to finish at 300°F from about 140°F internal.",
+    "Finish: Pull at 158°F and rest tented 30–45 minutes before carving; remove the skin at carving."
+   ],
+   "notes": [
+    "Jim's Thanksgiving turkey. Four bone-in breasts (from two turkeys), wet-brined overnight, smoked indirect on the Big Green Egg. Cooked Thanksgiving Day, Nov 26, 2026: on the Egg at 12:24 PM, pulled at 158°F at about 3:15 PM, rested 45 minutes tented, served at 4:00 PM. House notes: the family does not eat the skin — it stays on as insulation during the cook and comes off at carving. The 158°F pull plus a long tented rest is the house method: the meat rests well above 150°F far longer than the pasteurization table requires and stays juicier than a 165°F pull.",
+    "Time: Brine: about 12 3/4 hours overnight. Cook: about 3 hours, plus 45 minutes resting."
+   ],
+   "handwritingNotes": [],
+   "example": false,
+   "added": "2026-11-29",
+   "source": "memory",
+   "sourceNote": "Shared from memory by Jim Karle, November 2026."
+  },
+  {
+   "id": "eggplant-parmigiana",
+   "title": "Eggplant Parmigiana",
+   "attribution": "Mary Pepe",
+   "category": "Mains",
+   "description": "Mary Pepe's eggplant parmigiana — breaded rounds stacked with a ricotta, asiago, and parmesan mixture, with sauce on the bottom and on top, nothing in between.",
+   "prepTime": "Starts the day before (overnight pressing); day of about 1 1/2 to 2 hours",
+   "cookTime": "30-35 minutes",
+   "servings": "12 eggplant stacks",
+   "photo": "images/placeholder.svg",
+   "ingredients": [
+    "2 eggplants",
+    "Salt (for pressing the rounds, and garlic salt below)",
+    "Flour, seasoned with garlic salt and oregano",
+    "4 eggs (for the breading)",
+    "4 cups seasoned bread crumbs",
+    "Vegetable oil (for frying, 1.5 to 2 inches deep in the skillet)",
+    "Tomato sauce",
+    "32 oz ricotta cheese",
+    "2 eggs (for the cheese mixture)",
+    "1/4 cup half & half",
+    "1/2 cup asiago cheese",
+    "1/2 cup parmesan Reggiano cheese, plus a little more for the tops",
+    "1/2 cup mozzarella cheese (in the mixture), plus mozzarella slabs for the tops",
+    "1/2 Tbsp dried oregano",
+    "1 tsp garlic salt",
+    "1 tsp pepper",
+    "Fresh basil leaves (optional, for the tops)"
+   ],
+   "steps": [
+    "Peel the 2 eggplants and slice into 5/16-inch or 1/3-inch rounds with a mandolin.",
+    "Lay the rounds on jellyroll trays over paper towels; lightly salt both sides; stack the trays with weight on top to press out the water; refrigerate overnight. This must begin 1 day before the meal. Do not wash the salt off afterward.",
+    "Bring the rounds to room temperature. Bread them FEB: seasoned flour, then egg, then seasoned bread crumbs. Let the breaded rounds sit about 30 minutes so the breading sets.",
+    "Fry in vegetable oil at 325-350°F, no more than 3-4 rounds at a time, about 2 minutes per side, until golden and floating. Drain on layered paper towels. Do not stop mid-batch to add oil and reheat.",
+    "Make the cheese mixture: 32 oz ricotta, 2 eggs, 1/4 cup half & half, 1/2 cup asiago, 1/2 cup parmesan Reggiano, 1/2 cup mozzarella, 1/2 Tbsp dried oregano, 1 tsp garlic salt, 1 tsp pepper.",
+    "Foil a large tray and spray lightly with non-stick coating. Put a small amount of tomato sauce on the tray and set down the first round of each stack (largest rounds on the bottom). Cover with 1-2 heaping tablespoons of cheese mixture, add the second round and more cheese mixture, then the third round. Sauce goes on the bottom and on top only — nothing in between.",
+    "Top each stack with 1-2 large slabs of mozzarella, a generous amount of tomato sauce, and a little parmesan Reggiano. A few basil leaves on top if you like.",
+    "Bake at 350°F for 30-35 minutes, dishes at room temperature going in, uncovered, until the cheese is well melted, golden, and starting to darken. Rest 5-8 minutes and serve.",
+    "Pro tip: extra cheese mixture and sauce combine with par-cooked ziti topped with mozzarella for a baked ziti on the side — give the ziti plenty of sauce so it doesn't dry out."
+   ],
+   "notes": [
+    "Mary Pepe's eggplant parmigiana. Jim wrote the recipe up from watching Mary make it, and Mary reviewed and corrected his draft in April 2024 — she added the FEB breading step and the rule that sauce goes on the bottom of the pan and on top, nothing in between. Jim emailed this version to his sons Joe and James on April 28, 2024. The tomato sauce is used as an ingredient; Mary's sauce itself is not written out in the document.",
+    "Time: Prep starts the day before (overnight pressing). Day of: about 1 1/2 to 2 hours including frying, assembly, and a 30-35 minute bake."
+   ],
+   "handwritingNotes": [],
+   "example": false,
+   "added": "2026-11-29",
+   "source": "memory",
+   "sourceNote": "Shared from memory by Jim Karle, November 2026."
   }
  ]
 }
